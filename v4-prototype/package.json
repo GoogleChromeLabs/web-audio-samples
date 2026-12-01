@@ -10,6 +10,9 @@
     "preview": "astro preview",
     "astro": "astro"
   },
+  "overrides": {
+    "sharp": ">=0.35.4"
+  },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
     "astro": "^5.4.2",
