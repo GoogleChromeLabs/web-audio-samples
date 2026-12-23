@@ -20,6 +20,10 @@
       description: A live-coding environment and a visual debugger for the Web
         Audio API.
       href: https://hoch.github.io/canopy/
+    - title: Web Audio Studio
+      description: A browser-based Web Audio API playground with live audio graph
+        visualization and real-time node parameter control.
+      href: https://webaudio.studio/
     # - title: Rainfly
     #   description: AudioWorklet DSP Playground and Visualizer
     #   href: rainfly/
